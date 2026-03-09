@@ -1,0 +1,53 @@
+body{
+    margin:0;
+    font-family: Arial;
+}
+.hero-section{
+    height:100vh;
+
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),      url(header.jpeg);
+    background-size:cover;
+    background-position:center;
+    overflow:hidden; 
+}
+.nav-container{
+    width:90%;
+    margin:auto;
+    padding-top:20px;
+}
+.brand{
+    float:left;
+    color:#ff305b;
+    font-size:26px;
+    font-weight:bold;
+}
+.menu-links{
+    float:right;
+}
+
+.menu-links a{
+    float:left;
+    margin-left:20px;
+    text-decoration:none;
+    color:white;
+}
+.clear-fix{
+    clear:both;
+}
+
+.intro-box{
+    width:50%;
+    margin:220px auto;
+    text-align:center;
+    color:white;
+}
+
+.intro-box h1{
+    font-size:60px;
+    color:#ff305b;
+    margin:10px 0;
+}
+.intro-box h3{
+    font-weight:normal;
+    font-size:22px;
+}
